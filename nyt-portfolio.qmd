@@ -20,14 +20,16 @@ about:
     - text: Email
       icon: envelope
       href: mailto:sarak@ucsb.edu
+draft: true
+  website:
+  draft-mode: unlinked
 ---
 
 <h1>Welcome! I'm Sofia. </h1>
 
-I'm an early-career environmental data scientist passionate about data communication, visualization, and statistical analysis. I recently completed a Master of Environmental Data Science at the Bren School of Environmental Science & Management, and am currently searching for roles in NYC! 
+I'm an early-career data storyteller passionate about communication, visualization, and statistical analysis. I recently completed a Master of Environmental Data Science at the Bren School of Environmental Science & Management, and am currently searching for roles in NYC! 
 <br>
 
-Click around my website to learn more about me and all of my fun little projects :)
 
 ::: panel-tabset
 ### Education
@@ -38,13 +40,12 @@ Click around my website to learn more about me and all of my fun little projects
 
 ### Recent Highlights
 
-**Career Development Student Assistant** (2025 - Present) <br> Bren School | [My recent article](https://bren.ucsb.edu/news/5-years-meds-where-are-they-now)
+**Career Development Student Assistant** (2025 - 2026) <br> Bren School | [One of my recent articles](https://bren.ucsb.edu/stories/bren-alumni-spotlight-andrew-bartnik-meds-2023)
 
 **Water Quality Data Interactive Viewer** (July - August 2026) <br> Westport Conservation Department | [View here!](https://sofiasarak.shinyapps.io/water-quality-dashboard/)
 
 **Power lines and people -- Mapping how distribution grid constraints shape resilient and equitable energy transition** (June 2026) <br> Bren School | [Project deliverables](https://bren.ucsb.edu/projects/power-lines-and-people-mapping-how-distribution-grid-constraints-shape-resilient-and)
 
-For more information, [check out my resume](docs/Sarak_Resume.pdf){target="_blank"}!
 
 ### Fun Facts!
 
