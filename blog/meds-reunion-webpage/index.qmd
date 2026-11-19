@@ -1,11 +1,39 @@
 ---
-title: " "
+title: "Building a webpage for the MEDS reunion"
+description: "Practicing my GitHub website customizations."
+author: "Sofia Sarak"
+date: "October 19, 2026"
 format:
   html:
     theme: meds_reunion_theme.scss
     toc: false
-draft-linked: true
 ---
+
+<style>
+  /* Forcefully hides the post's title, description, and metadata blocks on this page only */
+  h1.post-title, 
+  .post-title, 
+  .post-header, 
+  .entry-title, 
+  .post-meta, 
+  .post-description,
+  p.meta {
+    display: none !important;
+    height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    visibility: hidden !important;
+  }
+</style>
+
+<div class="hide-post-title">
+
+<div style="background-color: white; color: black; padding: 15px; border: 1px solid #ccc; font-family: 'Manrope', sans-serif; font-size: 17px"> Over the summer I continued work as the Career Development Student Assistant at the Bren School. As part of my job, I contributed to alumni outreach and other program marketing, including projects that had to do with the 5-year MEDS reunion. One of my tasks was to create a webpage that hosts all of the necessary information for the reunion -- overview, schedule, and link to the RSVP platform -- as well as to get alumni excited about the event.
+
+**What I created is featured below.** This project did not end up being used for reunion advertising, but it did teach me skills in combining graphic design with GitHub websites, webpage formatting, and interactive features (like the button!). I really enjoyed the creative aspect of this project, including picking out visuals, typefaces, and the color scheme. </div>
+
+<br>
+<br>
 
 ```{r}
 #| eval: true
@@ -13,7 +41,7 @@ draft-linked: true
 #| fig-align: "center"
 #| out-width: "80%"
 #| fig-alt: "An infographic highlighting trends in the environmental data science job market from October 2025 through March 2026."
-knitr::include_graphics("images/reunion/meds_reunion.png")
+knitr::include_graphics("images/meds_reunion.png")
 ```
 
 ::: {.center-text}
@@ -21,34 +49,46 @@ The Bren School invites you to a reunion for the classes of 2022 through 2026 --
 :::
 
 
-# Itinerary
+## Itinerary
 
 :::: {layout-ncol=2}
-
 
 ::: {#first-column}
 
 +-----------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| Time      | Activity                                                                                                                                                                                                                                                                                 |
+
+| TIME      | ACTIVITY                                                                                                                                                                                                                                                                                 |
 +===========+==========================================================================================================================================================================================================================================================================================+
-| 1:00      | **Check-in** - Check in at the lobby of the Cabrillo Pavilion                                                                                                                                                                                                                        |
+
+| 1:00      | **Check-in** - Check in at the lobby of the Cabrillo Pavilion |
 +-----------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| 2:00      | **Panel 1**                                                                                                                                                                                                                                                         |
+
+| 1:30      | **Opening Remarks** |
 +-----------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| 3:00      | **Panel 2** - Alex Reed, Project Manager, Mapping Black California                                                                                                                                                                                                               |
-|           |                                                                                                                                                                                                                                                                                          |
-|           | **Combating Racism as a Public Health Crisis** - From Declarations to Action: How Data Preservation and Local News Engagement Can Drive Accountability                                                                                                                                   |
+
+| 2:00      | **Panel 1: Alumni in Energy Analytics**                                                                                 |
+|           | *This would be a description of the panel.*                                                                                                                                                                                                                                              |
 +-----------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| 4:00     | **Panel 4**                                                                                                                                                                                                                                                                         |
+
+| 3:00      | **Panel 2: The Changing Job Market**                                                                                                                                                                                                                                                     |
+|           | *This would be a description of the panel.*                                                                                                                                                                                                                                              |
+|           | **Panel 2 Resources** - *Link.*                                                                                                                                                                                                                                                          |
 +-----------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| 5:00     | **Reception**                                                                                                                                                                                                                                                             |
+
+| 4:00      | **Panel 3: Using Data to Explore Biodiversity**                                                                                                                                                                                                                                          |
 +-----------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| 10:45     | **Ideation Session** - Facilitated brainstorming to lay the groundwork for small group working sessions                                                                                                                                                                                  |
+
+| 5:00      | **Closing Remarks** Delivered by MEDS Program Director                                                                                                                                                                                                                                   |
 +-----------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| 11:30     | **Poster & Flash Talk Prep** - In your group, create a minimalist poster that communicates your idea and prep a 1 minute flash talk. Each group has 1 minute to present their idea to the group. During lunch, everyone explores the posters and thinks about what they want to work on. |
+
+| 5:30      | **Reception** Location: Bren Courtyard                                                                                                                                                                                                                                                   |
 +-----------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| 12:30     | **Lunch**                                                                                                                                                                                                                                                                                |
+
+| 6:00      | **Group Photo** - Gather in front of Bren Hall to take a photo with alumni, faculty, and staff!                                                                                                                                                                                          |
++-----------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
 :::
+
 ::: {#second-column}
 ```{r}
 #| eval: true
@@ -56,7 +96,7 @@ The Bren School invites you to a reunion for the classes of 2022 through 2026 --
 #| fig-align: "center"
 #| out-width: "80%"
 #| fig-alt: "An infographic highlighting trends in the environmental data science job market from October 2025 through March 2026."
-knitr::include_graphics("images/reunion/MEDS2022.jpg")
+knitr::include_graphics("images/MEDS2022.jpg")
 ```
 
 ```{r}
@@ -65,7 +105,7 @@ knitr::include_graphics("images/reunion/MEDS2022.jpg")
 #| fig-align: "center"
 #| out-width: "80%"
 #| fig-alt: "An infographic highlighting trends in the environmental data science job market from October 2025 through March 2026."
-knitr::include_graphics("images/reunion/MEDS2023.jpg")
+knitr::include_graphics("images/MEDS2023.jpg")
 ```
 
 ```{r}
@@ -74,7 +114,7 @@ knitr::include_graphics("images/reunion/MEDS2023.jpg")
 #| fig-align: "center"
 #| out-width: "80%"
 #| fig-alt: "An infographic highlighting trends in the environmental data science job market from October 2025 through March 2026."
-knitr::include_graphics("images/reunion/MEDS2024.jpg")
+knitr::include_graphics("images/MEDS2024.jpg")
 ```
 
 ```{r}
@@ -83,7 +123,7 @@ knitr::include_graphics("images/reunion/MEDS2024.jpg")
 #| fig-align: "center"
 #| out-width: "80%"
 #| fig-alt: "An infographic highlighting trends in the environmental data science job market from October 2025 through March 2026."
-knitr::include_graphics("images/reunion/MEDS2025.jpg")
+knitr::include_graphics("images/MEDS2025.jpg")
 ```
 
 ```{r}
@@ -92,14 +132,15 @@ knitr::include_graphics("images/reunion/MEDS2025.jpg")
 #| fig-align: "center"
 #| out-width: "80%"
 #| fig-alt: "An infographic highlighting trends in the environmental data science job market from October 2025 through March 2026."
-knitr::include_graphics("images/reunion/MEDS2026.jpg")
+knitr::include_graphics("images/MEDS2026.jpg")
 ```
 :::
 
 ::::
 
 
-# Have you RSVPed?
+
+## Have you RSVPed?
 
 See who else is attending and get access to the photo album!
 
@@ -112,8 +153,15 @@ See who else is attending and get access to the photo album!
 # border: 2px solid #003660; (to change border color of button)
 ```
 
+<br>
+<br>
 
 <div id="guest-buttons"></div>
+
+<div style="background-color: white; color: black; padding: 15px; border: 1px solid #ccc; font-family: 'Manrope', sans-serif; font-size: 17px"> In the future, I really want to figure out how to change the line color of that *one* gray line in the lefthand table. I tried for a while. </div>
+
+</div>
+
 
 <!-- <script> -->
 <!-- fetch('guests.csv') -->

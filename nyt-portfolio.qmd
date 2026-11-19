@@ -1,0 +1,56 @@
+---
+title: "Sofia Sarak"
+format: html
+image: images/channel_headshot.jpg
+include-after-body: portfolio.html
+navbar: false
+about:
+  template: trestles
+  image-shape: round
+  #image-width: 
+  links:
+    - text: LinkedIn
+      icon: linkedin
+      href: https://linkedin.com/in/sofiasarak
+      target: _blank # ensures that link is opened in a new browser tab
+    - text: GitHub
+      icon: github
+      href: https://github.com/sofiasarak
+      target: -blank
+    - text: Email
+      icon: envelope
+      href: mailto:sarak@ucsb.edu
+---
+
+<h1>Welcome! I'm Sofia. </h1>
+
+I'm an early-career environmental data scientist passionate about data communication, visualization, and statistical analysis. I recently completed a Master of Environmental Data Science at the Bren School of Environmental Science & Management, and am currently searching for roles in NYC! 
+<br>
+
+Click around my website to learn more about me and all of my fun little projects :)
+
+::: panel-tabset
+### Education
+
+**Master of Environmental Data Science** (2026) <br>Bren School of Environmental Science & Management @ University of California, Santa Barbara (UCSB)
+
+**Bachelor of Arts in Earth & Environmental Sciences, Economics** (2025) <br> Wesleyan University @ Middletown, CT
+
+### Recent Highlights
+
+**Career Development Student Assistant** (2025 - Present) <br> Bren School | [My recent article](https://bren.ucsb.edu/news/5-years-meds-where-are-they-now)
+
+**Water Quality Data Interactive Viewer** (July - August 2026) <br> Westport Conservation Department | [View here!](https://sofiasarak.shinyapps.io/water-quality-dashboard/)
+
+**Power lines and people -- Mapping how distribution grid constraints shape resilient and equitable energy transition** (June 2026) <br> Bren School | [Project deliverables](https://bren.ucsb.edu/projects/power-lines-and-people-mapping-how-distribution-grid-constraints-shape-resilient-and)
+
+For more information, [check out my resume](docs/Sarak_Resume.pdf){target="_blank"}!
+
+### Fun Facts!
+
+{{< fa earth-europe title="descriptive text for accessibility" >}}  I'm first-generation American, and I grew up speaking Russian and Ukrainian at home.
+
+{{< fa book-bookmark title="descriptive text for accessibility" >}}  I love to read! Some recent favorites include [Educated](https://www.goodreads.com/book/show/35133922-educated) by Tara Westover and [Happy City](https://www.goodreads.com/book/show/13330588-happy-city?from_search=true&from_srp=true&qid=K5OBEgo4XG&rank=1) by Charles Montgomery.
+
+{{< fa person-swimming title="descriptive text for accessibility" >}}  When I'm not coding, I'm probably doing some sort of physical activity. Like many environmental scientists, I enjoy hiking, but I'm also a big fan of weightlifting and swimming laps at the pool.
+:::
