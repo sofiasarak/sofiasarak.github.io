@@ -43,6 +43,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="site_libs/bootstrap/bootstrap-7d341458f1800ac3a01c8af2a99e457d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -129,8 +132,7 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#grid-constraints-pose-limits-on-californias-electrification-findings-and-recommendations-for-a-more-equitable-energy-transition" id="toc-grid-constraints-pose-limits-on-californias-electrification-findings-and-recommendations-for-a-more-equitable-energy-transition" class="nav-link active" data-scroll-target="#grid-constraints-pose-limits-on-californias-electrification-findings-and-recommendations-for-a-more-equitable-energy-transition">Grid constraints pose limits on California’s electrification; findings and recommendations for a more equitable energy transition</a></li>
-  <li><a href="#background" id="toc-background" class="nav-link" data-scroll-target="#background">Background</a></li>
+  <li><a href="#background" id="toc-background" class="nav-link active" data-scroll-target="#background">Background</a></li>
   <li><a href="#preliminary-findings-not-yet-tested-for-statistical-significance" id="toc-preliminary-findings-not-yet-tested-for-statistical-significance" class="nav-link" data-scroll-target="#preliminary-findings-not-yet-tested-for-statistical-significance">Preliminary Findings (not yet tested for statistical significance)</a></li>
   <li><a href="#conclusion-and-recommendations" id="toc-conclusion-and-recommendations" class="nav-link" data-scroll-target="#conclusion-and-recommendations">Conclusion and Recommendations</a></li>
   </ul>
@@ -164,10 +166,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="grid-constraints-pose-limits-on-californias-electrification-findings-and-recommendations-for-a-more-equitable-energy-transition" class="level3">
-<h3 class="anchored" data-anchor-id="grid-constraints-pose-limits-on-californias-electrification-findings-and-recommendations-for-a-more-equitable-energy-transition">Grid constraints pose limits on California’s electrification; findings and recommendations for a more equitable energy transition</h3>
 <p>Small-scale energy generation and storage technologies, such as rooftop solar or electric vehicles, play a large role in decarbonizing energy systems. However, they require grid infrastructure capacity, which is unevenly distributed across communities. We find that disadvantaged communities have more hosting capacity but less installed generation per household, Hispanic communities hold a smaller share of hosting capacity than of the population, and 7% of census tracts do not currently meet projected load requirements for 2035.</p>
-</section>
 <section id="background" class="level3">
 <h3 class="anchored" data-anchor-id="background">Background</h3>
 <p>In an effort to combat climate change, California aims to be carbon-neutral by 2045, largely through the electrification of buildings and transportation. However, this transition is constrained by grid limitations: distribution circuits have finite connection capacities that determine the amount of new energy sources that can be added. These capacities cannot be exceeded without infrastructure updates, restricting communities from the residential energy transition.</p>
@@ -179,7 +178,27 @@ ul.task-list li input[type="checkbox"] {
 <p>California Disadvantaged Community (DAC) status is primarily defined through environmental burden and median household income. When comparing the statewide medians of DAC and non-DAC communities, DAC communities have a larger median per-household hosting capacity but a smaller median per-household generation. This suggests that DAC communities have less installed generation than their grid capacity would allow.</p>
 <p><strong>II. 7% of census tracts do not currently meet projected energy grid load in 2035</strong></p>
 <p>By subtracting 2035 projected load from current ICA data, we find that 7% of census tracts – representing approximately 250,000 homes – do not currently have the grid capacity to support electrification and future energy demands. Figures 1 and 2 show the distribution of project headroom for census tracts in 2035 if infrastructure is not updated.</p>
-<p>Figure 1 (left): Census tracts that do not meet projected load are located across California, with some concentration inland. Figure 2 (right): The distribution of 2035 projected headroom (in kW), confirming that the majority of census tracts do meet projected load demands.</p>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="memo_images/census_tract_map.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Caption for first image"><img src="memo_images/census_tract_map.png" class="img-fluid figure-img" alt="Caption for first image"></a></p>
+<figcaption>Caption for first image</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="memo_images/.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Caption for second image"><img src="memo_images/.png" class="img-fluid figure-img" alt="Caption for second image"></a></p>
+<figcaption>Caption for second image</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<p><em>Figure 1 (left): Census tracts that do not meet projected load are located across California, with some concentration inland. Figure 2 (right): The distribution of 2035 projected headroom (in kW), confirming that the majority of census tracts do meet projected load demands.</em></p>
 <p><strong>III. Hispanic communities are underrepresented in hosting capacity relative to their proportion of the entire population</strong></p>
 <p>We calculated equity ratios to compare the difference between each racial/ethnic group’s proportion of hosting capacity compared to the group’s proportion of California’s population. This is done to explore our results through a lens that weighs energy grid capacity by the racial/ethnic proportions of each census tract.</p>
 <p>We find that Hispanic communities have equity ratios of less than 1 for both total and solar hosting capacity (0.95 and 0.96, respectively). Other sociodemographic groups (Asian, Black, Native American, Other/Multi, and White) are equitably or over-represented on the electric grid.</p>
@@ -617,6 +636,38 @@ ul.task-list li input[type="checkbox"] {
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

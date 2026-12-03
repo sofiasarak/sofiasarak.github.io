@@ -21,8 +21,6 @@ about:
       icon: envelope
       href: mailto:sarak@ucsb.edu
 draft: true
-  website:
-  draft-mode: unlinked
 ---
 
 <h1>Welcome! I'm Sofia. </h1>
