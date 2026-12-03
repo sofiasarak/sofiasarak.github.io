@@ -7,6 +7,7 @@ format:
   html:
     theme: meds_reunion_theme.scss
     toc: false
+draft: true
 ---
 
 <style>
