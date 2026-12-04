@@ -8,8 +8,9 @@
 
 <meta name="author" content="Sofia Sarak">
 <meta name="dcterms.date" content="2026-12-04">
+<meta name="description" content="Working with a local conservation department to make public data more accessible.">
 
-<title>Building a Water Quality Dashboard with R Shiny Apps – Sofia Sarak</title>
+<title>Building a Water Quality Dashboard with R Shiny – Sofia Sarak</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -163,8 +164,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <header id="title-block-header" class="quarto-title-block default page-columns page-full">
   <div class="quarto-title-banner page-columns page-full">
     <div class="quarto-title column-page-left">
-      <h1 class="title">Building a Water Quality Dashboard with R Shiny Apps</h1>
-                      </div>
+      <h1 class="title">Building a Water Quality Dashboard with R Shiny</h1>
+                  <div>
+        <div class="description">
+          Working with a local conservation department to make public data more accessible.
+        </div>
+      </div>
+                </div>
   </div>
     
   
@@ -202,7 +208,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#steps" id="toc-steps" class="nav-link" data-scroll-target="#steps">Steps</a></li>
   <li><a href="#challenges" id="toc-challenges" class="nav-link" data-scroll-target="#challenges">Challenges</a></li>
   <li><a href="#bits-i-am-proud-of" id="toc-bits-i-am-proud-of" class="nav-link" data-scroll-target="#bits-i-am-proud-of">Bits I am Proud Of</a></li>
-  <li><a href="#something-i-want-to-improve-on" id="toc-something-i-want-to-improve-on" class="nav-link" data-scroll-target="#something-i-want-to-improve-on">Something I Want to Improve On</a></li>
+  <li><a href="#future-improvements" id="toc-future-improvements" class="nav-link" data-scroll-target="#future-improvements">Future Improvements</a></li>
   <li><a href="#acknowledgements" id="toc-acknowledgements" class="nav-link" data-scroll-target="#acknowledgements">Acknowledgements</a></li>
   </ul></li>
   </ul>
@@ -215,9 +221,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 
 
-<p>This past summer I had the privilege of working with the <a href="https://www.westportct.gov/government/departments-a-z/conservation-department">Westport Conservation Department</a> in Westport, Connecticut to help them develop a data visualization tool that maps urban water quality over time. We were working with a dataset collected by <a href="https://earthplace.org/harbor-watch/">Harbor Watch</a>, a local water quality monitoring nonprofit, which I had interned for in the summer of 2023! It was very cool to apply my data skills to map sites and information that I actually remember sampling.</p>
+<p>This past summer I had the privilege of working with the <a href="https://www.westportct.gov/government/departments-a-z/conservation-department">Westport Conservation Department</a> in Westport, Connecticut to help them develop a data visualization tool that maps urban water quality over time. We were working with a dataset collected by <a href="https://earthplace.org/harbor-watch/">Harbor Watch</a>, a local water quality monitoring nonprofit, which I had interned for in the summer of 2023! It was very cool to work with information that I actually remember sampling.</p>
 <div class="quarto-layout-panel" data-layout="[80,20]">
-<div class="quarto-layout-row">
+<div class="quarto-layout-row quarto-layout-valign-center">
 <div id="first-column" class="quarto-layout-cell" style="flex-basis: 80.0%;justify-content: flex-start;">
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
@@ -231,25 +237,25 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 <div id="second-column" class="quarto-layout-cell" style="flex-basis: 20.0%;justify-content: flex-start;">
 <div class="center-text">
-<p><a href="https://sofiasarak.shinyapps.io/water-quality-dashboard/" class="btn" style="background-color: #D7EBF5; color: white; font-size: 15px; padding: 20px 40px;">✰ Access here! ✰</a></p>
+<p><a href="https://sofiasarak.shinyapps.io/water-quality-dashboard/" class="btn" style="background-color: #D7EBF5; color: #182B68; font-size: 15px; padding: 20px 22px;">✰ Access here! ✰</a></p>
 </div>
 </div>
 </div>
 </div>
-<p>I built the dashboard using R Shiny Apps, a framework I learned during my time at the Bren School. In fact, my capstone team had at one point <em>intended</em> to create a dashboard as one of our project deliverables, but we had to scrap the idea as project priorities changed. All that is to say, I was really excited for the opportunity to apply by Shiny skills to a real project!</p>
-<p>In this blog post I will highlight some challenges I encountered as well as the things I am proud of. Feel free to visit the dashboard’s (GitHub repo)[https://github.com/sofiasarak/westport-water-dashboard] for a breakdown of the actual code as well as data sources. For R Shiny App resources generally, frankly I would recommend checking out <a href="https://samanthacsik.github.io/courses/eds-296-shiny/">Sam Shanny-Csik’s materials</a> - she was the instructor for my graduate school course!</p>
+<p>I built the dashboard using the R Shiny package, a framework I learned during my time at the Bren School. In fact, my capstone team had at one point <em>intended</em> to create a dashboard as one of our project deliverables, but we had to scrap the idea as project priorities changed. All that is to say, I was really excited for the opportunity to practice my Shiny skills with a real project!</p>
+<p>In this blog post, I will highlight some challenges I encountered as well as the things I am proud of. Feel free to visit the dashboard’s [GitHub repo](https://github.com/sofiasarak/westport-water-dashboard) for a breakdown of the actual code as well as data sources. For R Shiny app resources generally, I would recommend checking out <a href="https://samanthacsik.github.io/courses/eds-296-shiny/">Sam Shanny-Csik’s materials</a> - she was the instructor for my graduate school course!</p>
 <section id="westport-water-quality-dashboard" class="level2">
 <h2 class="anchored" data-anchor-id="westport-water-quality-dashboard">Westport Water Quality Dashboard</h2>
 <section id="objective" class="level3">
 <h3 class="anchored" data-anchor-id="objective">Objective</h3>
-<p>The Westport Conservation Department has access to decades’ worth of local water quality data - particularly, bacteria concentrations of local streams. However, they had no way of visualizing or efficiently communicating this data. The goal of this project is to help make this information for transparent for the public, as well as to make it easier for the department to make policy decisions.</p>
+<p>The Westport Conservation Department has access to decades’ worth of local water quality data - particularly, bacteria concentrations of local streams. However, they had no way of visualizing or efficiently communicating this data. The goal of this project was to help make this information more transparent for the public, as well as to help guide the department in policy decisions.</p>
 </section>
 <section id="steps" class="level3">
 <h3 class="anchored" data-anchor-id="steps">Steps</h3>
-<p>My workflow was generally as follows:</p>
+<p>My workflow went as follows:</p>
 <ol type="1">
-<li>Access and clean data for just one stream, for a subset of the year.</li>
-<li>Create a dashboard just for this one sample of the data. Gather and implement input from the department staff.</li>
+<li>Access and clean data on only one stream, from only a few years.</li>
+<li>Create a dashboard for this one sample of the data. Gather and implement input from the department staff into this preliminary dashboard.</li>
 <li>Develop data cleaning scripts for the rest of the data, and clean it!</li>
 <li>Scale the dashboard, so now it includes water quality data for all years and all streams.</li>
 <li>Implement final stylistic customizations.</li>
@@ -258,15 +264,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="challenges" class="level3">
 <h3 class="anchored" data-anchor-id="challenges">Challenges</h3>
 <p><strong>Point Data, Line Geometries</strong></p>
-<p>The data I was working with was collected at sampling sites - so, single geographic points. However, the Westport Conservation team and I decided that the most intuitive way to display this information is to map the values on the river geometries (so that the river sections nearest to the sampling point corresponded to the sampling point’s bacteria concentration). Now, this method doesn’t take into account true river flow or direction, so it isn’t completely accurate. This caveat was noted in the dashboard itself.</p>
-<p>Plotting the sampling point values onto the river geometries was SUCH A HEADACHE. The end result isn’t too complicated - I segmented each river geometry and added the values in through a geospatial join - but this took SO much trial and error. The most important thing I learned from this struggle is that starting out simple and building your way up is often the most reliable approach, even if it seems like it would take the longest.</p>
+<p>The data I was working with was collected at sampling sites - so, single geographic points. However, the Westport Conservation team and I decided that the most intuitive way to display this information is to map the values on the river geometries (so that the river sections nearest to the sampling point corresponded to the sampling point’s bacteria concentration). This method doesn’t take into account true river flow or direction, which is a caveat I noted in the dashboard itself.</p>
+<p>Plotting the sampling point values onto the river geometries was SUCH A HEADACHE. The end result isn’t too complicated - I segmented each river geometry and added the values in through a geospatial join - but this took SO much trial and error. The most important thing I learned from this struggle is that starting out simple and building your way up is often the most reliable approach, even if it seems like it will take the longest.</p>
 <p><strong>Working Independently</strong></p>
-<p>Though I have completed independent data science tasks in the past (mainly as part of coursework), this was my first time undertaking a large project with little to no technical assistance. The Westport Conservation team offered advice and set the direction of the dashboard, but I was the only one implementing the data science work. This required referencing other people’s R Shiny App code, reading documentation, and relying on (and very frequently, arguing with) LLMs like Claude to add the features I wanted. I really appreciate this as a learning experience in being resourceful…but I would be lying if I said I didn’t get frustrated at times.</p>
+<p>Though I have completed independent data science tasks in the past (mainly as part of coursework), this was my first time undertaking a large project with little to no technical assistance. The Westport Conservation team offered advice and set the direction of the dashboard, but I was the only one implementing the data science work. This required referencing other people’s R Shiny code, reading documentation, and relying on (and very frequently, arguing with) LLMs like Claude to add the features I wanted. I really appreciate this as a learning experience in being resourceful. . . but I would be lying if I said I didn’t get frustrated at times.</p>
 </section>
 <section id="bits-i-am-proud-of" class="level3">
 <h3 class="anchored" data-anchor-id="bits-i-am-proud-of">Bits I am Proud Of</h3>
 <p><strong>Implementing Interactivity</strong></p>
-<p>This was my first time coding a click reaction! I made it so that by clicking a certain river segment or sampling point, that river’s raw data is presented in a table below the map. The filtered df looked like this:</p>
+<p>This was my first time coding a click reaction! I made it so that by clicking a certain river segment or sampling point, that river’s raw data is presented in a table below the map. The filtered dataframe looked like this:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>  clicked_river <span class="ot">&lt;-</span> <span class="fu">reactive</span>({</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    d <span class="ot">&lt;-</span> input<span class="sc">$</span>map_marker_click  <span class="co"># or _shape_click if using polylines</span></span>
@@ -277,7 +283,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>    df<span class="sc">$</span>river_name[df<span class="sc">$</span>site_name <span class="sc">==</span> d<span class="sc">$</span>id][<span class="dv">1</span>] <span class="co"># layerId comes back as $id</span></span>
 <span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>  })</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<p>Adding the raw data table into the dashboard (albeit, filtered) provides more transparency for users who need it.</p>
+<p>Adding the raw (filtered) data table into the dashboard provides more transparency for users who need it.</p>
 <p><strong>Webpage Formatting</strong></p>
 <p>Organizing the different dashboard components - header, body, text boxes, tables, map - within the UI took some fiddling. Messing around with it made me feel like a ~real programmer~ (though I am far from it).</p>
 <p><strong>Customizations</strong></p>
@@ -285,9 +291,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p><strong>Working Independently</strong></p>
 <p>Yes, this was one of my challenges, but I’m also really proud of myself for it!! I proved to myself that I could build data projects from the ground up, can provide useful insight into feasibility and interpretability, and work creatively.</p>
 </section>
-<section id="something-i-want-to-improve-on" class="level3">
-<h3 class="anchored" data-anchor-id="something-i-want-to-improve-on">Something I Want to Improve On</h3>
-<p>If you opt to play the data through the years (by clicking the small orange triangle in the top right), the gray, data-less river geometries map over and over again with each iteration. This creates a moment where the map is blank. A more seamless approach would be to map the gray streams <em>without</em> the filtered, reactive dataframe, so they are plotted at all times. Then, maybe I could map the colored rivers (that contain data) on top?</p>
+<section id="future-improvements" class="level3">
+<h3 class="anchored" data-anchor-id="future-improvements">Future Improvements</h3>
+<p>On the dashboard, if you opt to play the data through the years (by clicking the small orange triangle in the top right), the gray, data-less river geometries map over and over again with each iteration. This creates a moment where the map is blank. A more seamless approach would be to map the gray streams <em>without</em> the filtered, reactive dataframe, so they are plotted at all times. Then, maybe I could map the colored rivers (that contain data) on top?</p>
 </section>
 <section id="acknowledgements" class="level3">
 <h3 class="anchored" data-anchor-id="acknowledgements">Acknowledgements</h3>
